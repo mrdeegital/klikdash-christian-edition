@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_ask">Ask AI</string>
+    <string name="app_settings">KlikDash Settings</string>
+
+    <string name="lang_id">INDONESIA</string>
+    <string name="lang_en">ENGLISH</string>
+
+    <string name="common_back">Back</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_save">Save</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_close">Close</string>
+
+    <string-array name="prayer_names">
+        <item>LAUDS</item>
+        <item>TERCE</item>
+        <item>MIDDAY</item>
+        <item>VESPERS</item>
+        <item>COMPLINE</item>
+    </string-array>
+    <string-array name="liturgical_seasons">
+        <item>ADVENT</item>
+        <item>CHRISTMAS</item>
+        <item>EPIPHANY</item>
+        <item>LENT</item>
+        <item>HOLY WEEK</item>
+        <item>EASTER</item>
+        <item>PENTECOST</item>
+        <item>ORDINARY</item>
+    </string-array>
+    <string-array name="liturgical_feasts">
+        <item>CHRISTMAS DAY</item>
+        <item>NEW YEAR</item>
+        <item>EPIPHANY</item>
+        <item>ASH WEDNESDAY</item>
+        <item>PALM SUNDAY</item>
+        <item>MAUNDY THURSDAY</item>
+        <item>GOOD FRIDAY</item>
+        <item>EASTER SUNDAY</item>
+        <item>ASCENSION DAY</item>
+        <item>PENTECOST</item>
+        <item>TRINITY SUNDAY</item>
+        <item>CHRIST THE KING</item>
+    </string-array>
+    <string-array name="day_names">
+        <item>SUNDAY</item>
+        <item>MONDAY</item>
+        <item>TUESDAY</item>
+        <item>WEDNESDAY</item>
+        <item>THURSDAY</item>
+        <item>FRIDAY</item>
+        <item>SATURDAY</item>
+    </string-array>
+    <string-array name="month_names">
+        <item>JANUARY</item>
+        <item>FEBRUARY</item>
+        <item>MARCH</item>
+        <item>APRIL</item>
+        <item>MAY</item>
+        <item>JUNE</item>
+        <item>JULY</item>
+        <item>AUGUST</item>
+        <item>SEPTEMBER</item>
+        <item>OCTOBER</item>
+        <item>NOVEMBER</item>
+        <item>DECEMBER</item>
+    </string-array>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="weather_tag">WEATHER · OPEN-METEO</string>
+    <string name="weather_title">%1$s</string>
+    <string name="weather_metrics">Humidity %1$d%%  ·  Wind %2$d km/h</string>
+    <string name="weather_forecast">Forecast: %1$s</string>
+    <string name="weather_empty">No cached weather yet. Tap REFRESH or PICK CITY.</string>
+    <string name="weather_refresh">REFRESH</string>
+    <string name="weather_unit_f">USE °F</string>
+    <string name="weather_unit_c">USE °C</string>
+    <string name="weather_pick_city">PICK CITY</string>
+    <string name="weather_use_gps">FOLLOW GPS</string>
+    <string name="weather_city_hint">e.g. Jakarta, Singapore, Manila</string>
+    <string name="weather_search_fail">Failed to search cities</string>
+    <string name="weather_city_none">No matching city found</string>
+
+    <string name="cleaner_title">HEADUNIT CONTROL METHOD</string>
+    <string name="cleaner_desc">Safely disable curated bloatware without uninstalling and restore anytime. Active launcher &amp; keyboard are always protected.</string>
+    <string name="cleaner_mode_adb">LOCAL ADB</string>
+    <string name="cleaner_mode_root">ROOT (SU)</string>
+    <string name="cleaner_mode_lan">LAN ADB</string>
+    <string name="cleaner_lan_title">REMOTE LAN ADB TARGET</string>
+    <string name="cleaner_lan_desc">Current target: %1$s:%2$d (private RFC1918 LAN only).</string>
+    <string name="cleaner_lan_edit">EDIT IP</string>
+    <string name="cleaner_lan_ip">HEADUNIT IP ADDRESS</string>
+    <string name="cleaner_lan_port">ADB TCP PORT</string>
+    <string name="cleaner_lan_bad_ip">Enter a private LAN IPv4 address (192.168.x.x / 10.x.x.x / 172.16-31.x.x)</string>
+    <string name="cleaner_lan_bad_port">Port must be between 1 and 65535</string>
+    <string name="cleaner_adb_title">PORT DIAGNOSTICS &amp; SCAN</string>
+    <string name="cleaner_ports_desc">ADB port 5555: %1$s · Port 8555: %2$s\nDevice: %3$s (Android %4$s)</string>
+    <string name="cleaner_open">OPEN</string>
+    <string name="cleaner_closed">CLOSED</string>
+    <string name="cleaner_scan">SCAN SYSTEM</string>
+    <string name="cleaner_scanning">SCANNING…</string>
+    <string name="cleaner_tcp_off">TCP OFF</string>
+    <string name="cleaner_tcp_opened">ADB TCP port %1$d enabled</string>
+    <string name="cleaner_tcp_closed">ADB TCP port disabled</string>
+    <string name="cleaner_adb_prompt_title">Allow ADB</string>
+    <string name="cleaner_target_summary">Target: %1$s (uid=%2$s · profile %3$s)\nAuto-protected — Launcher: %4$s · Keyboard: %5$s</string>
+    <string name="cleaner_generic">generic</string>
+    <string name="cleaner_candidates_header">SAFE BLOATWARE FOUND (%1$d)</string>
+    <string name="cleaner_candidates_empty">No active catalog bloatware packages found on this target.</string>
+    <string name="cleaner_vendor_tag">VENDOR 8227</string>
+    <string name="cleaner_disable_btn">DISABLE</string>
+    <string name="cleaner_disable_confirm">Disable %1$s?\n\n%2$s\n\nYou can restore it anytime from the list below.</string>
+    <string name="cleaner_disable_done">%1$s disabled and verified</string>
+    <string name="cleaner_restore_header">RESTORABLE (%1$d)</string>
+    <string name="cleaner_restore_btn">RESTORE</string>
+    <string name="cleaner_restore_done">%1$s re-enabled successfully</string>
+</resources>

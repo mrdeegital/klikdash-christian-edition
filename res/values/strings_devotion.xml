@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_devotion">Saat Teduh</string>
+    <string name="channel_devotion">Audio Saat Teduh</string>
+    <string name="channel_prayer">Pengingat Jam Doa</string>
+    <string name="devotion_morning">PAGI</string>
+    <string name="devotion_evening">PETANG</string>
+    <string name="devotion_listen">DENGARKAN</string>
+    <string name="devotion_play">PUTAR</string>
+    <string name="devotion_pause">JEDA</string>
+    <string name="devotion_stop">HENTI</string>
+    <string name="devotion_prev_btn">SEBELUMNYA</string>
+    <string name="devotion_next_btn">BERIKUTNYA</string>
+    <string name="devotion_reset_btn">ULANG</string>
+    <string name="devotion_amen_btn">AMIN · SELESAI</string>
+    <string name="devotion_tap_count">AMIN · %1$d/%2$d</string>
+    <string name="devotion_done_next">LANJUT →</string>
+    <string name="devotion_done_short">SELESAI</string>
+    <string name="devotion_no_tts_title">Mesin Suara (TTS) Belum Terpasang</string>
+    <string name="devotion_no_tts_msg">Headunit memerlukan Google Speech Services dari Play Store agar Saat Teduh dan Alkitab dapat dibacakan dengan suara.</string>
+    <string name="prayer_notify_title">JAM DOA · %1$s · %2$s</string>
+    <string name="prayer_notify_body">%1$s — %2$s</string>
+</resources>

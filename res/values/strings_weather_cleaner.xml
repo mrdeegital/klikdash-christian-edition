@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="weather_tag">CUACA · OPEN-METEO</string>
+    <string name="weather_title">%1$s</string>
+    <string name="weather_metrics">Kelembapan %1$d%%  ·  Angin %2$d km/j</string>
+    <string name="weather_forecast">Prakiraan: %1$s</string>
+    <string name="weather_empty">Belum ada data cuaca tersimpan. Ketuk PERBARUI atau PILIH KOTA.</string>
+    <string name="weather_refresh">PERBARUI</string>
+    <string name="weather_unit_f">PAKAI °F</string>
+    <string name="weather_unit_c">PAKAI °C</string>
+    <string name="weather_pick_city">PILIH KOTA</string>
+    <string name="weather_use_gps">IKUTI GPS</string>
+    <string name="weather_city_hint">mis. Jakarta, Surabaya, Bandung</string>
+    <string name="weather_search_fail">Gagal mencari kota</string>
+    <string name="weather_city_none">Kota tidak ditemukan</string>
+
+    <string name="cleaner_title">METODE KONTROL HEADUNIT</string>
+    <string name="cleaner_desc">Nonaktifkan bloatware aman tanpa menghapus permanen dan pulihkan kapan saja. Launcher &amp; keyboard aktif selalu dilindungi.</string>
+    <string name="cleaner_mode_adb">ADB LOKAL</string>
+    <string name="cleaner_mode_root">ROOT (SU)</string>
+    <string name="cleaner_mode_lan">ADB LAN</string>
+    <string name="cleaner_lan_title">TARGET ADB JARINGAN (LAN)</string>
+    <string name="cleaner_lan_desc">Alamat saat ini: %1$s:%2$d (hanya jaringan privat RFC1918).</string>
+    <string name="cleaner_lan_edit">UBAH IP</string>
+    <string name="cleaner_lan_ip">ALAMAT IP HEADUNIT</string>
+    <string name="cleaner_lan_port">PORT ADB TCP</string>
+    <string name="cleaner_lan_bad_ip">Masukkan IPv4 jaringan lokal (192.168.x.x / 10.x.x.x / 172.16-31.x.x)</string>
+    <string name="cleaner_lan_bad_port">Port harus antara 1 dan 65535</string>
+    <string name="cleaner_adb_title">DIAGNOSTIK PORT &amp; PEMINDAIAN</string>
+    <string name="cleaner_ports_desc">Port ADB 5555: %1$s · Port 8555: %2$s\nPerangkat: %3$s (Android %4$s)</string>
+    <string name="cleaner_open">TERBUKA</string>
+    <string name="cleaner_closed">TERTUTUP</string>
+    <string name="cleaner_scan">PINDAI SISTEM</string>
+    <string name="cleaner_scanning">MEMINDAI…</string>
+    <string name="cleaner_tcp_off">TUTUP TCP</string>
+    <string name="cleaner_tcp_opened">Port ADB TCP %1$d diaktifkan</string>
+    <string name="cleaner_tcp_closed">Port ADB TCP dimatikan</string>
+    <string name="cleaner_adb_prompt_title">Izinkan ADB</string>
+    <string name="cleaner_target_summary">Target: %1$s (uid=%2$s · profil %3$s)\nTerlindungi otomatis — Launcher: %4$s · Keyboard: %5$s</string>
+    <string name="cleaner_generic">umum</string>
+    <string name="cleaner_candidates_header">BLOATWARE AMAN DITEMUKAN (%1$d)</string>
+    <string name="cleaner_candidates_empty">Tidak ada paket katalog bloatware yang masih aktif pada target ini.</string>
+    <string name="cleaner_vendor_tag">VENDOR 8227</string>
+    <string name="cleaner_disable_btn">NONAKTIFKAN</string>
+    <string name="cleaner_disable_confirm">Nonaktifkan %1$s?\n\n%2$s\n\nPaket dapat dipulihkan kembali dari riwayat di bawah.</string>
+    <string name="cleaner_disable_done">%1$s dinonaktifkan dan diverifikasi</string>
+    <string name="cleaner_restore_header">DAPAT DIPULIHKAN (%1$d)</string>
+    <string name="cleaner_restore_btn">PULIHKAN</string>
+    <string name="cleaner_restore_done">%1$s berhasil diaktifkan kembali</string>
+</resources>

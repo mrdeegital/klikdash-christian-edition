@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_bible">Holy Bible</string>
+    <string name="channel_bible">Bible Audio</string>
+    <string name="bible_all">ALL</string>
+    <string name="bible_ot">OT</string>
+    <string name="bible_nt">NT</string>
+    <string name="bible_loading">Loading chapter…</string>
+    <string name="bible_need_net">Chapter not cached offline yet. Connect to internet or switch to WEB.</string>
+    <string name="bible_verses_unit">verses</string>
+    <string name="bible_download_tb">GET TB</string>
+    <string name="bible_downloading">GET %1$d%%</string>
+    <string name="bible_offline_ok">TB OFFLINE ✓</string>
+    <string name="bible_offline_ready">Full Indonesian TB Bible is already saved offline.</string>
+    <string name="bible_download_done">Full Indonesian TB Bible downloaded for offline use.</string>
+    <string name="bible_download_fail">Failed to download TB Bible: %1$s</string>
+    <string name="bible_rep_next">CONTINUE</string>
+    <string name="bible_rep_verse">REPEAT VERSE</string>
+    <string name="bible_rep_chapter">REPEAT CH.</string>
+</resources>

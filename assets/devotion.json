@@ -1,0 +1,174 @@
+{
+  "morning": [
+    {
+      "id": "morning_thanks",
+      "titleId": "Doa Pagi & Ucapan Syukur",
+      "titleEn": "Morning Prayer & Thanksgiving",
+      "refId": "Ratapan 3:22-23",
+      "refEn": "Lamentations 3:22-23",
+      "textId": "Bapa di surga, kami mengucap syukur atas hari baru dan napas kehidupan yang Engkau karuniakan. Kasih setia-Mu tak berkesudahan, selalu baru tiap pagi. Pimpinlah hati, pikiran, dan setiap keputusan kami hari ini agar memuliakan nama-Mu. Di dalam nama Tuhan Yesus Kristus, kami berdoa. Amin.",
+      "textEn": "Heavenly Father, thank You for this new day and the breath of life You have graciously given. Your steadfast love never ceases and Your mercies are new every morning. Guide our hearts, minds, and every decision today to honor Your name. In Jesus' name we pray. Amen.",
+      "amenId": "Amin. Tak berkesudahan kasih setia TUHAN.",
+      "amenEn": "Amen. The steadfast love of the Lord never ceases.",
+      "repeat": 1
+    },
+    {
+      "id": "lords_prayer",
+      "titleId": "Doa Bapa Kami",
+      "titleEn": "The Lord's Prayer",
+      "refId": "Matius 6:9-13",
+      "refEn": "Matthew 6:9-13",
+      "textId": "Bapa kami yang di sorga, Dikuduskanlah nama-Mu, datanglah Kerajaan-Mu, jadilah kehendak-Mu di bumi seperti di sorga. Berikanlah kami pada hari ini makanan kami yang secukupnya dan ampunilah kami akan kesalahan kami, seperti kami juga mengampuni orang yang bersalah kepada kami; dan janganlah membawa kami ke dalam pencobaan, tetapi lepaskanlah kami dari pada yang jahat. Karena Engkaulah yang empunya Kerajaan dan kuasa dan kemuliaan sampai selama-lamanya. Amin.",
+      "textEn": "Our Father in heaven, may Your name be kept holy. Let Your Kingdom come. Let Your will be done on earth as it is in heaven. Give us today our daily bread. Forgive us our debts, as we also forgive our debtors. Bring us not into temptation, but deliver us from the evil one. For Yours is the Kingdom, the power, and the glory forever. Amen.",
+      "amenId": "Amin. Terjadilah kehendak-Mu.",
+      "amenEn": "Amen. Your will be done.",
+      "repeat": 1
+    },
+    {
+      "id": "psalm_121",
+      "titleId": "Mazmur Penjagaan Perjalanan",
+      "titleEn": "Psalm 121 — Guardian of the Journey",
+      "refId": "Mazmur 121:1-8",
+      "refEn": "Psalm 121:1-8",
+      "textId": "Aku melayangkan mataku ke gunung-gunung; dari manakah akan datang pertolonganku? Pertolonganku ialah dari TUHAN, yang menjadikan langit dan bumi. Ia takkan membiarkan kakimu goyah, Penjagamu tidak akan terlelap. TUHAN akan menjaga engkau terhadap segala kecelakaan; Ia akan menjaga nyawamu. TUHAN akan menjaga keluar masukmu, dari sekarang sampai selama-lamanya.",
+      "textEn": "I will lift up my eyes to the hills. Where does my help come from? My help comes from Yahweh, who made heaven and earth. He will not allow your foot to be moved. He who keeps you will not slumber. Yahweh will keep you from all evil; He will keep your soul. Yahweh will keep your going out and your coming in, from this time forward, and forever more.",
+      "amenId": "Pertolongan kita ialah dari TUHAN.",
+      "amenEn": "Our help comes from the Lord.",
+      "repeat": 1
+    },
+    {
+      "id": "morning_travel",
+      "titleId": "Doa Perlindungan Berkendara",
+      "titleEn": "Prayer for Safe Driving",
+      "refId": "Amsal 3:5-6",
+      "refEn": "Proverbs 3:5-6",
+      "textId": "Tuhan Yesus, sertailah kami di sepanjang perjalanan hari ini. Berikanlah ketenangan, kewaspadaan, mata yang awas, dan hati yang sabar saat mengemudi. Jauhkanlah kendaraan kami dari mara bahaya, lindungilah keluarga dan setiap pengguna jalan yang kami jumpai, hingga tiba di tujuan dengan selamat. Amin.",
+      "textEn": "Lord Jesus, accompany us throughout today's journey. Grant calm focus, alertness, watchful eyes, and a patient spirit behind the wheel. Keep our vehicle safe from harm, protect our loved ones and every traveler we meet along the road, and bring us safely to our destination. Amen.",
+      "amenId": "Tuhan menyertai perjalanan ini.",
+      "amenEn": "May the Lord watch over this journey.",
+      "repeat": 1
+    },
+    {
+      "id": "psalm_23",
+      "titleId": "Mazmur 23: Tuhan Gembalaku",
+      "titleEn": "Psalm 23 — The Lord Is My Shepherd",
+      "refId": "Mazmur 23:1-6",
+      "refEn": "Psalm 23:1-6",
+      "textId": "TUHAN adalah gembalaku, takkan kekurangan aku. Ia membaringkan aku di padang yang berumput hijau, Ia membimbing aku ke air yang tenang; Ia menyegarkan jiwaku. Sekalipun aku berjalan dalam lembah kekelaman, aku tidak takut bahaya, sebab Engkau besertaku; gada-Mu dan tongkat-Mu, itulah yang menghibur aku.",
+      "textEn": "Yahweh is my shepherd; I shall lack nothing. He makes me lie down in green pastures. He leads me beside still waters. He restores my soul. Even though I walk through the valley of the shadow of death, I will fear no evil, for You are with me. Your rod and Your staff, they comfort me.",
+      "amenId": "Kebajikan dan kemurahan mengikuti kami.",
+      "amenEn": "Goodness and mercy shall follow us all our days.",
+      "repeat": 1
+    },
+    {
+      "id": "morning_kyrie",
+      "titleId": "Doa Penyerahan Singkat",
+      "titleEn": "Morning Surrender Prayer",
+      "refId": "Filipi 4:13",
+      "refEn": "Philippians 4:13",
+      "textId": "Tuhan Yesus Kristus, kuatkanlah aku, bimbinglah langkahku, dan penuhi hariku dengan damai sejahtera-Mu.",
+      "textEn": "Lord Jesus Christ, strengthen me, guide my steps, and fill my day with Your peace.",
+      "amenId": "Ketuk 3× untuk menyerahkan langkah hari ini.",
+      "amenEn": "Tap 3× to commit today's steps to Christ.",
+      "repeat": 3
+    },
+    {
+      "id": "apostles_creed",
+      "titleId": "Pengakuan Iman Rasuli",
+      "titleEn": "The Apostles' Creed",
+      "refId": "Pengakuan Ekumenis",
+      "refEn": "Ecumenical Creed",
+      "textId": "Aku percaya kepada Allah, Bapa yang Mahakuasa, Khalik langit dan bumi. Dan kepada Yesus Kristus, Anak-Nya yang tunggal, Tuhan kita. Aku percaya kepada Roh Kudus, Gereja yang kudus dan am, persekutuan orang kudus, pengampunan dosa, kebangkitan daging dan hidup yang kekal. Amin.",
+      "textEn": "I believe in God, the Father almighty, creator of heaven and earth, and in Jesus Christ, His only Son, our Lord. I believe in the Holy Spirit, the holy catholic Church, the communion of saints, the forgiveness of sins, the resurrection of the body, and life everlasting. Amen.",
+      "amenId": "Amin.",
+      "amenEn": "Amen.",
+      "repeat": 1
+    }
+  ],
+  "evening": [
+    {
+      "id": "evening_thanks",
+      "titleId": "Doa Syukur Petang",
+      "titleEn": "Evening Thanksgiving",
+      "refId": "Mazmur 92:2-3",
+      "refEn": "Psalm 92:1-2",
+      "textId": "Tuhan yang penuh kasih, terima kasih atas pemeliharaan-Mu sepanjang hari ini: atas pekerjaan, kekuatan, dan keselamatan di setiap jalan yang kami tempuh. Segala hormat dan syukur kami naikkan hanya bagi nama-Mu. Amin.",
+      "textEn": "Gracious Lord, thank You for Your faithful care throughout this day—for strength in our work and safety along every road we traveled. All praise and thanksgiving belong to Your name alone. Amen.",
+      "amenId": "Sebab kasih setia-Mu baik di waktu malam.",
+      "amenEn": "Your faithfulness endures throughout the night.",
+      "repeat": 1
+    },
+    {
+      "id": "psalm_91",
+      "titleId": "Mazmur 91: Lindungan Yang Mahatinggi",
+      "titleEn": "Psalm 91 — Shelter of the Most High",
+      "refId": "Mazmur 91:1-4",
+      "refEn": "Psalm 91:1-4",
+      "textId": "Orang yang duduk dalam lindungan Yang Mahatinggi dan bermalam dalam naungan Yang Mahakuasa akan berkata kepada TUHAN: \"Tempat perlindunganku dan kubu pertahananku, Allahku, yang kupercayai.\" Dengan kepak-Nya Ia akan menudungi engkau, di bawah sayap-Nya engkau akan berlindung, kesetiaan-Nya ialah perisai dan pagar tembok.",
+      "textEn": "He who dwells in the secret place of the Most High will rest in the shadow of the Almighty. I will say of Yahweh, \"He is my refuge and my fortress; my God, in whom I trust.\" He will cover you with His feathers. Under His wings you will take refuge. His faithfulness is your shield and rampart.",
+      "amenId": "Dalam naungan-Nya ada perlindungan.",
+      "amenEn": "Under His wings we are safe.",
+      "repeat": 1
+    },
+    {
+      "id": "evening_return",
+      "titleId": "Doa Perjalanan Pulang & Keluarga",
+      "titleEn": "Prayer for Homeward Journey & Family",
+      "refId": "Bilangan 6:24-26",
+      "refEn": "Numbers 6:24-26",
+      "textId": "Tuhan Yesus, saat senja tiba, bimbinglah perjalanan pulang kami dengan aman. Jagailah keluarga dan rumah kami dalam naungan-Mu. TUHAN memberkati dan melindungi kami, TUHAN menyinari kami dengan wajah-Nya dan memberi kami damai sejahtera. Amin.",
+      "textEn": "Lord Jesus, as evening settles, guide our journey home in peace. Watch over our family and household in Your care. May the Lord bless us and keep us; may the Lord make His face shine upon us and give us peace. Amen.",
+      "amenId": "Damai sejahtera menyertai rumah kami.",
+      "amenEn": "The peace of Christ rest upon our home.",
+      "repeat": 1
+    },
+    {
+      "id": "evening_lords_prayer",
+      "titleId": "Doa Bapa Kami",
+      "titleEn": "The Lord's Prayer",
+      "refId": "Matius 6:9-13",
+      "refEn": "Matthew 6:9-13",
+      "textId": "Bapa kami yang di sorga, Dikuduskanlah nama-Mu, datanglah Kerajaan-Mu, jadilah kehendak-Mu di bumi seperti di sorga. Berikanlah kami pada hari ini makanan kami yang secukupnya dan ampunilah kami akan kesalahan kami, seperti kami juga mengampuni orang yang bersalah kepada kami; dan janganlah membawa kami ke dalam pencobaan, tetapi lepaskanlah kami dari pada yang jahat. Amin.",
+      "textEn": "Our Father in heaven, may Your name be kept holy. Let Your Kingdom come. Let Your will be done on earth as it is in heaven. Give us today our daily bread. Forgive us our debts, as we also forgive our debtors. Bring us not into temptation, but deliver us from the evil one. Amen.",
+      "amenId": "Amin.",
+      "amenEn": "Amen.",
+      "repeat": 1
+    },
+    {
+      "id": "psalm_4",
+      "titleId": "Damai di Malam Hari",
+      "titleEn": "Psalm 4 — Peace in the Evening",
+      "refId": "Mazmur 4:9",
+      "refEn": "Psalm 4:8",
+      "textId": "Dengan tenteram aku mau membaringkan diri, lalu segera tidur, sebab hanya Engkaulah, ya TUHAN, yang membiarkan aku diam dengan aman.",
+      "textEn": "In peace I will both lay myself down and sleep, for You, Yahweh alone, make me live in safety.",
+      "amenId": "Ketuk 3× untuk menyerahkan lelah hari ini.",
+      "amenEn": "Tap 3× to release today's cares in peace.",
+      "repeat": 3
+    },
+    {
+      "id": "evening_peace",
+      "titleId": "Doa Pengampunan & Ketenangan",
+      "titleEn": "Prayer for Forgiveness & Rest",
+      "refId": "1 Petrus 5:7",
+      "refEn": "1 Peter 5:7",
+      "textId": "Bapa, ampunilah segala kelalaian dan kata-kata kami sepanjang hari ini. Kami menyerahkan seluruh kekhawatiran ke dalam tangan-Mu yang berkuasa, karena Engkau memelihara kami. Amin.",
+      "textEn": "Father, forgive any shortcomings and careless words from today. We cast every worry and burden into Your mighty hands, knowing You care for us. Amen.",
+      "amenId": "Sebab Ia memelihara kamu.",
+      "amenEn": "For He cares for you.",
+      "repeat": 1
+    },
+    {
+      "id": "doxology",
+      "titleId": "Doksologi & Berkat Malam",
+      "titleEn": "Evening Doxology & Blessing",
+      "refId": "Yudas 1:24-25",
+      "refEn": "Jude 1:24-25",
+      "textId": "Bagi Dia, yang berkuasa menjaga supaya jangan kamu tersandung dan yang membawa kamu dengan tak bernoda dan penuh kegembiraan di hadapan kemuliaan-Nya, Allah yang esa, Juruselamat kita oleh Yesus Kristus, Tuhan kita, bagi Dia adalah kemuliaan, kebesaran, kekuatan dan kuasa sebelum segala abad dan sekarang dan sampai selama-lamanya. Amin.",
+      "textEn": "Now to Him who is able to keep them from stumbling, and to present you faultless before the presence of His glory in great joy, to God our Savior, who alone is wise, be glory and majesty, dominion and power, both now and forever. Amen.",
+      "amenId": "Haleluya. Amin.",
+      "amenEn": "Alleluia. Amen.",
+      "repeat": 1
+    }
+  ]
+}

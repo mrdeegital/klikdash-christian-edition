@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home, laci aplikasi, sambutan, notifikasi singkat, pengingat jam doa. Teks dengan spasi ganda/di tepi diberi tanda kutip
+     supaya aapt tidak merapatkannya. -->
+<resources>
+    <!-- Label bawaan ubin (lihat HomeActivity.DEFAULT_TEXT) -->
+    <string name="home_tile_phone">TELEPON</string>
+    <string name="home_tile_devotion">SAAT TEDUH</string>
+    <string name="home_tile_bible">ALKITAB</string>
+    <string name="home_tile_camera">KAMERA 360</string>
+    <string name="home_tile_system">SISTEM</string>
+    <string name="home_tile_ask">TANYA AI</string>
+
+    <string name="home_tile_all">SEMUA</string>
+    <string name="home_tile_apps">"APLIKASI  →"</string>
+    <string name="home_tile_morning">PAGI</string>
+    <string name="home_tile_evening">PETANG</string>
+    <string name="home_tile_assistant">ASISTEN AI</string>
+    <string name="home_tile_empty">KOSONG</string>
+    <string name="home_tile_tap_to_fill">KETUK UNTUK ISI</string>
+
+    <string name="home_ram">RAM %1$d%%</string>
+    <string name="home_cpu">CPU %1$d°C</string>
+    <string name="home_cpu_hot">CPU %1$d°C · PANAS</string>
+    <string name="home_disk">PENYIMPANAN</string>
+    <string name="home_disk_short">DISK</string>
+    <string name="home_date">%1$d %2$s %3$d</string>
+    <string name="home_speed_unit">KM/H</string>
+    <string name="home_make_default">JADIKAN TAMPILAN UTAMA</string>
+    <string name="home_prayer_next_in">▸ %1$s DALAM %2$s</string>
+    <string name="home_weather_unset">CUACA · ⚙</string>
+    <string name="home_location_approx">" · PERKIRAAN"</string>
+    <string name="home_cannot_open">Tidak bisa membuka aplikasi</string>
+
+    <string name="home_all_apps">SEMUA APLIKASI</string>
+    <string name="home_pick_for_slot">PILIH UNTUK SLOT %1$02d</string>
+    <plurals name="home_app_count">
+        <item quantity="other">%1$d APLIKASI</item>
+    </plurals>
+    <string name="home_app_filtered">%1$d DARI %2$d</string>
+    <string name="home_search">CARI APLIKASI</string>
+    <string name="home_search_short">CARI</string>
+    <string name="home_settings_button">"⚙  PENGATURAN"</string>
+    <string name="home_close_button">"TUTUP  ✕"</string>
+    <string name="home_apps_loading">MEMUAT DAFTAR APLIKASI…</string>
+    <string name="home_no_apps">TIDAK ADA APLIKASI</string>
+    <string name="home_no_apps_for">TIDAK ADA APLIKASI “%1$s”</string>
+    <string name="home_app_menu_tag">APLIKASI</string>
+    <string name="home_hide_desc">Sembunyikan dari Semua Aplikasi? Cocok untuk ikon yang muncul dobel. Aplikasinya tidak dihapus, dan bisa dimunculkan lagi di Pengaturan → Aplikasi tersembunyi.</string>
+    <string name="home_hide">Sembunyikan</string>
+    <string name="home_app_info">Info aplikasi</string>
+    <string name="home_hidden_done">%1$s disembunyikan</string>
+
+    <string name="home_default_ok">KlikDash sekarang tampilan utama</string>
+    <string name="home_need_adb">Belum berhasil: ADB headunit tidak bisa dihubungi. Aktifkan USB debugging di Opsi pengembang, lalu coba lagi.</string>
+    <string name="home_need_adb_port">Belum berhasil: USB debugging sudah aktif, tapi headunit ini belum membuka ADB untuk aplikasi (port 5555, umum di Android 11 ke atas). Buka sekali dari komputer dengan adb tcpip 5555 (langkahnya di panduan pemasangan), lalu coba lagi.</string>
+    <string name="home_need_adb_port_laptop">Belum berhasil: USB debugging sudah aktif, tapi port ADB 5555 tertutup. Di Android 10 ke bawah, buka sekali dari laptop Windows: unduh klikapps.ashafizullah.com/adb, klik dua kali file-nya, sambungkan kabel USB, lalu izinkan di headunit.</string>
+    <string name="home_adb_allow">Muncul pertanyaan \"Allow USB debugging?\": centang \"Always allow\", lalu ketuk OK.</string>
+    <string name="home_adb_denied">Belum diizinkan. Ketuk tombolnya lagi, centang \"Always allow\" pada pertanyaan \"Allow USB debugging?\", lalu ketuk OK.</string>
+    <string name="home_setprop_failed">Belum berhasil: headunit ini menolak mengganti tampilan utama lewat ADB.</string>
+    <string name="home_restore_message">Kembali ke launcher bawaan? KlikDash tetap terpasang dan bisa dijadikan tampilan utama lagi dari tombol di home-nya.</string>
+    <string name="home_restore_confirm">Kembali</string>
+    <string name="home_port_not_kept_title">Port ADB tidak tetap terbuka</string>
+    <string name="home_port_not_kept_message">Headunit ini menutup port ADB 5555 setiap kali dinyalakan ulang. Bila tampilan utama KlikDash suatu saat gagal terbuka, headunit bisa tertahan di logo dan tidak bisa dipulihkan dari jarak jauh: KlikDash tidak bisa kembali ke launcher bawaan sendiri, dan perlu kabel USB ke laptop atau recovery. Tetap jadikan tampilan utama?</string>
+    <string name="home_port_not_kept_confirm">Tetap jadikan</string>
+
+    <!-- Mode aman setelah home crash berulang (lihat Guard) -->
+    <string name="guard_title">KlikDash berhenti beberapa kali saat dibuka</string>
+    <string name="guard_message">Supaya headunit tetap bisa dipakai, home dibuka dalam mode aman. Ketuk COBA LAGI, atau kembali ke launcher bawaan. Bila terus berulang, kirim foto layar ini ke pengembang.</string>
+    <string name="guard_retry">COBA LAGI</string>
+    <string name="guard_stock">LAUNCHER BAWAAN</string>
+
+    <string name="home_notch_book">KITAB %1$d</string>
+    <string name="home_notch_devotion">SAAT TEDUH</string>
+    <string name="home_notch_paused">JEDA</string>
+    <string name="home_notch_playing">ALKITAB</string>
+
+    <string name="welcome_head">SELAMAT JALAN</string>
+    <string name="welcome_head_title">"%1$s  ·  %2$s"</string>
+    <plurals name="welcome_closing_in">
+        <item quantity="other">"TERTUTUP DALAM %1$d DETIK  ·  KETUK UNTUK MENUTUP"</item>
+    </plurals>
+    <string name="welcome_default_title">Doa Perjalanan</string>
+    <string name="welcome_default_verse">TUHAN akan menjaga keluar masukmu, dari sekarang sampai selama-lamanya.</string>
+    <string name="welcome_default_ref">Mazmur 121:8</string>
+    <string name="welcome_default_text">Tuhan Yesus, sertailah perjalanan kami hari ini dengan damai sejahtera, ketenangan, dan keselamatan hingga tujuan. Amin.</string>
+
+    <string name="notice_ok">BERHASIL</string>
+    <string name="notice_fail">GAGAL</string>
+    <string name="notice_remind">PENGINGAT</string>
+    <string name="notice_info">INFO</string>
+    <string name="quick_title">PANEL CEPAT</string>
+    <string name="quick_volume">VOLUME</string>
+    <string name="quick_mute">MUTE</string>
+    <string name="quick_brightness">KECERAHAN</string>
+    <string name="quick_screen">LAYAR</string>
+    <string name="quick_saver">SCREENSAVER SEKARANG</string>
+    <string name="quick_brightness_allow">Izinkan KlikDash mengubah setelan sistem, lalu kembali untuk mengatur kecerahan.</string>
+    <string name="quick_settings">PENGATURAN</string>
+    <string name="quick_split">LAYAR TERBAGI</string>
+    <string name="quick_split_pick">PILIH 2 APLIKASI</string>
+    <string name="home_split_left">LAYAR TERBAGI · APLIKASI KIRI</string>
+    <string name="home_split_right">LAYAR TERBAGI · APLIKASI KANAN</string>
+    <string name="split_same">Pilih aplikasi lain untuk sisi kanan.</string>
+    <string name="split_swap">⇄  TUKAR</string>
+    <string name="split_unsupported">Headunit ini tidak mengizinkan dua aplikasi dalam satu layar.</string>
+    <string name="split_need_reboot">Jendela berdampingan baru aktif setelah headunit dinyalakan ulang. Nyalakan ulang sekali, lalu coba lagi.</string>
+    <string name="split_hint">Ketuk pegangan di tengah untuk menutup salah satu aplikasi atau menukar sisi. Geser untuk mengubah ukuran, ke tepi untuk menutup.</string>
+    <string name="split_close_all">✕  TUTUP SEMUA</string>
+    <string name="split_warn_title">Dua aplikasi sekaligus bisa bikin lambat</string>
+    <string name="split_warn_text">Menjalankan dua aplikasi bersamaan butuh RAM dan prosesor lebih. Di sebagian headunit, terutama yang RAM-nya kecil, layar bisa tersendat atau salah satu aplikasi tertutup sendiri. Hasilnya tergantung spesifikasi headunit masing-masing. Lanjutkan?</string>
+    <string name="split_warn_go">LANJUTKAN</string>
+    <string name="split_warn_never">JANGAN INGATKAN LAGI</string>
+</resources>

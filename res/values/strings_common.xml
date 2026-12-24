@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Teks bersama. Bahasa Indonesia adalah bawaan (res/values); terjemahan English di res/values-en. -->
+<resources>
+    <string name="app_ask">Tanya AI</string>
+    <string name="app_settings">Pengaturan KlikDash</string>
+
+    <string name="lang_id">INDONESIA</string>
+    <string name="lang_en">ENGLISH</string>
+
+    <string name="common_back">Kembali</string>
+    <string name="common_cancel">Batal</string>
+    <string name="common_save">Simpan</string>
+    <string name="common_delete">Hapus</string>
+    <string name="common_close">Tutup</string>
+
+    <string-array name="prayer_names">
+        <item>PAGI</item>
+        <item>TERCE</item>
+        <item>TENGAH</item>
+        <item>PETANG</item>
+        <item>MALAM</item>
+    </string-array>
+    <string-array name="liturgical_seasons">
+        <item>ADVEN</item>
+        <item>MASA NATAL</item>
+        <item>EPIFANI</item>
+        <item>PRAPASKAH</item>
+        <item>PEKAN SUCI</item>
+        <item>MASA PASKAH</item>
+        <item>PENTAKOSTA</item>
+        <item>MINGGU BIASA</item>
+    </string-array>
+    <string-array name="liturgical_feasts">
+        <item>HARI NATAL</item>
+        <item>TAHUN BARU</item>
+        <item>HARI EPIFANI</item>
+        <item>RABU ABU</item>
+        <item>MINGGU PALMA</item>
+        <item>KAMIS PUTIH</item>
+        <item>JUMAT AGUNG</item>
+        <item>HARI PASKAH</item>
+        <item>KENAIKAN TUHAN</item>
+        <item>PENTAKOSTA</item>
+        <item>TRITUNGGAL</item>
+        <item>KRISTUS RAJA</item>
+    </string-array>
+    <string-array name="day_names">
+        <item>MINGGU</item>
+        <item>SENIN</item>
+        <item>SELASA</item>
+        <item>RABU</item>
+        <item>KAMIS</item>
+        <item>JUMAT</item>
+        <item>SABTU</item>
+    </string-array>
+    <string-array name="month_names">
+        <item>JANUARI</item>
+        <item>FEBRUARI</item>
+        <item>MARET</item>
+        <item>APRIL</item>
+        <item>MEI</item>
+        <item>JUNI</item>
+        <item>JULI</item>
+        <item>AGUSTUS</item>
+        <item>SEPTEMBER</item>
+        <item>OKTOBER</item>
+        <item>NOVEMBER</item>
+        <item>DESEMBER</item>
+    </string-array>
+</resources>

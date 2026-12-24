@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_close">CLOSE  ✕</string>
+    <string-array name="settings_tab_names">
+        <item>LAUNCHER</item>
+        <item>POWER SAVER</item>
+        <item>CLEANER &amp; ADB</item>
+        <item>AI ASSISTANT</item>
+        <item>KLIKBEAM</item>
+        <item>ACCOUNT</item>
+        <item>UPDATES</item>
+    </string-array>
+    <string-array name="settings_tab_captions">
+        <item>DISPLAY &amp; SHORTCUTS</item>
+        <item>BACKGROUND APPS</item>
+        <item>DEBLOAT &amp; DIAGNOSTICS</item>
+        <item>PROFILES &amp; VOICE</item>
+        <item>PHONE MIRROR · BETA</item>
+        <item>PARKING &amp; TRIPS</item>
+        <item formatted="false">VERSION %1$s</item>
+    </string-array>
+
+    <!-- Kelompok tab Launcher: judul dan ringkasan setelan -->
+    <string name="settings_group_look">DISPLAY</string>
+    <string name="settings_group_prayer">PRAYER &amp; LITURGY</string>
+    <string name="settings_group_home">HOME</string>
+    <string name="settings_group_system">SYSTEM</string>
+    <string name="settings_group_theme_auto">AUTO THEME</string>
+    <string name="settings_group_tiles">%1$d TILES</string>
+    <string name="settings_group_alert">ALERTS %1$s</string>
+    <string name="settings_group_saver">%1$s · %2$s</string>
+    <string name="settings_group_welcome">WELCOME %1$s</string>
+    <string name="settings_group_start">OPENS %1$s</string>
+    <string name="settings_group_pin">PIN ON</string>
+    <string name="settings_group_hidden">%1$d HIDDEN</string>
+
+    <string name="settings_on">ON</string>
+    <string name="settings_off">OFF</string>
+
+    <string name="settings_home_title">HOME SCREEN</string>
+    <string name="settings_home_on">KlikDash is the headunit\'s home screen. You can switch back to the stock launcher at any time; KlikDash stays installed.</string>
+    <string name="settings_home_off">The stock launcher is still the home screen. Make KlikDash the home screen so it shows every time the headunit starts.</string>
+    <string name="settings_home_restore">STOCK LAUNCHER</string>
+    <string name="settings_home_make">MAKE DEFAULT</string>
+
+    <string name="settings_clock_title">CLOCK FORMAT</string>
+    <string name="settings_clock_desc">Clock on the home screen, prayer hours, and daily reminders. 12-hour shows AM/PM next to the clock.</string>
+    <string name="settings_clock_24">24-HOUR</string>
+    <string name="settings_clock_12">12-HOUR</string>
+    <string name="settings_orient_title">SCREEN ORIENTATION</string>
+    <string name="settings_orient_desc">Auto follows the headunit\'s rotation. Choose LANDSCAPE if the screen turns portrait after KlikDash becomes the home screen: that headunit\'s panel is natively portrait and its stock launcher forces landscape. Applies to every KlikDash screen.</string>
+    <string name="settings_orient_auto">AUTO</string>
+    <string name="settings_orient_landscape">LANDSCAPE</string>
+    <string name="settings_orient_portrait">PORTRAIT</string>
+    <string name="settings_method_title">PRAYER HOURS SCHEDULE</string>
+    <string name="settings_method_desc">Active: %1$s. Solar syncs Lauds, Midday, and Vespers with local sunrise and sunset (%2$s–%3$s).</string>
+    <string name="settings_method_fixed">FIXED (06·09·12·18·21)</string>
+    <string name="settings_method_solar">SOLAR (SUNRISE–SUNSET)</string>
+    <string name="settings_method_fixed_name">Fixed Canonical Hours (06:00, 09:00, 12:00, 18:00, 21:00)</string>
+    <string name="settings_method_solar_name">Solar Aligned (Sunrise, 09:00, Noon, Sunset, 21:00)</string>
+    <string name="settings_liturgy_title">LITURGICAL CALENDAR TODAY</string>
+    <string name="settings_liturgy_desc">%1$s · Daily verse: %2$s.</string>
+
+    <string name="settings_lang_title">LANGUAGE</string>
+    <string name="settings_lang_desc">KlikDash display language. The AI assistant has its own language setting in the AI Assistant tab.</string>
+
+    <string name="settings_theme_title">THEME</string>
+    <string name="settings_theme_auto_title">AUTOMATIC THEME</string>
+    <string name="settings_theme_auto_desc">Switches between a day theme and a night theme with the sun at the headunit\'s location. Today, day runs from %1$s to %2$s.</string>
+    <string name="settings_theme_day_title">DAY THEME</string>
+    <string name="settings_theme_day_desc">Used from sunrise (%1$s) to sunset (%2$s).</string>
+    <string name="settings_theme_night_title">NIGHT THEME</string>
+    <string name="settings_theme_night_desc">Used from sunset (%1$s) until sunrise (%2$s).</string>
+
+    <string name="settings_tiles_title">NUMBER OF SHORTCUTS</string>
+    <string name="settings_tiles_desc">Shortcuts on the home screen, including ALL. Fewer shortcuts make the clock, prayer hours, shortcuts, icons and labels bigger. Hidden shortcuts are kept and come back when you raise the number.</string>
+
+    <string name="settings_wp_title">HOME WALLPAPER</string>
+    <string name="settings_wp_default">DEFAULT</string>
+    <string name="settings_wp_desc_default">Uses the lightweight solid KlikDash theme backdrop.</string>
+    <string name="settings_wp_desc_photo">Your custom photo behind the home dashboard (dimmed so controls remain crisp).</string>
+    <string name="settings_wp_saved">Home wallpaper saved</string>
+
+    <string name="settings_saver_title">SCREENSAVER</string>
+    <string name="settings_saver_desc">The clock and date, shown when the home screen has not been touched for 30 seconds or the chosen minutes. Only on the home screen: it never covers other apps such as Maps or CarPlay. Tap the screen to go back.</string>
+    <string name="settings_saver_sec">%1$d SEC</string>
+    <string name="settings_saver_sec_long">%1$d SEC</string>
+    <string name="settings_saver_min_long">%1$d MIN</string>
+    <string name="settings_saver_bg_title">SCREENSAVER BACKGROUND</string>
+    <string name="settings_saver_bg_black_desc">Plain black, easiest on the eyes at night.</string>
+    <string name="settings_saver_bg_photo_desc">A photo of your choice, dimmed a little so the clock stays readable.</string>
+    <string name="settings_saver_black">BLACK</string>
+    <string name="settings_saver_photo">PHOTO</string>
+    <string name="settings_saver_change">CHANGE PHOTO</string>
+    <string name="settings_saver_preview">TRY</string>
+    <string name="settings_saver_no_picker">This headunit has no app for picking photos</string>
+    <string name="settings_saver_saved">Screensaver photo saved</string>
+    <string name="settings_saver_failed">The photo could not be opened. Try another one.</string>
+
+    <string name="settings_welcome_title">WELCOME</string>
+    <string name="settings_welcome_desc">Shown on the home screen when the headunit starts. %1$s</string>
+    <string name="settings_welcome_now_off">Currently off.</string>
+    <string name="settings_welcome_now_custom">Currently using your own text.</string>
+    <string name="settings_welcome_now_default">Currently the traveler\'s prayer &amp; Scripture verse (default).</string>
+    <string name="settings_welcome_default">DEFAULT</string>
+    <string name="settings_welcome_custom">CUSTOM</string>
+    <string name="settings_welcome_view">VIEW</string>
+    <string name="settings_welcome_disabled">The welcome screen is off</string>
+    <string name="settings_welcome_dialog">Custom welcome</string>
+    <string name="settings_welcome_f_title">TITLE</string>
+    <string name="settings_welcome_f_title_hint">e.g. Traveler\'s Prayer</string>
+    <string name="settings_welcome_f_verse">BIBLE VERSE / QUOTE (OPTIONAL)</string>
+    <string name="settings_welcome_f_verse_hint">e.g. The Lord is my shepherd; I shall lack nothing.</string>
+    <string name="settings_welcome_f_ref">SCRIPTURE REFERENCE (OPTIONAL)</string>
+    <string name="settings_welcome_f_ref_hint">e.g. Psalm 23:1</string>
+    <string name="settings_welcome_f_text">PRAYER OR MESSAGE</string>
+    <string name="settings_welcome_f_text_hint">e.g. Lord Jesus, bless our journey today.</string>
+    <string name="settings_welcome_need_text">Fill in a verse or prayer message</string>
+
+    <string name="settings_start_title">OPEN AT STARTUP</string>
+    <string name="settings_start_desc_none">Pick one app to open automatically when the headunit starts, e.g. Maps or a music player. Currently none.</string>
+    <string name="settings_start_desc">%1$s opens automatically when the headunit starts. If the welcome card is shown, it opens after the card closes. It does not open while the car is moving.</string>
+    <string name="settings_start_missing">The chosen app is no longer on this headunit. Pick another one or turn it off.</string>
+    <string name="settings_start_pick">PICK</string>
+    <string name="settings_start_change">CHANGE</string>
+    <string name="settings_start_dialog">App to open at startup</string>
+    <string name="settings_start_set">%1$s will open when the headunit starts</string>
+
+    <string name="settings_prayer_title">PRAYER HOUR REMINDERS</string>
+    <string name="settings_prayer_desc">Notifications when each daily prayer hour arrives with a devotional verse. Also appears over other apps like Maps.</string>
+    <string name="settings_prayer_test">TEST</string>
+    <string name="settings_prayer_hours_title">REMINDER HOURS</string>
+    <string name="settings_prayer_hours_desc">Choose which of the five daily prayer hours trigger notifications.</string>
+
+    <string name="settings_tiles_reset_title">HOME SHORTCUTS</string>
+    <string name="settings_tiles_reset_desc">Long-press a shortcut on the home screen to change or move its app. Reset restores the KlikDash default layout.</string>
+    <string name="settings_tiles_reset">RESET</string>
+    <string name="settings_tiles_reset_confirm">Restore all home shortcuts to the default layout?</string>
+    <string name="settings_tiles_reset_button">Reset</string>
+    <string name="settings_tiles_reset_done">Shortcuts restored to default</string>
+
+    <string name="settings_hidden_title">HIDDEN APPS</string>
+    <string name="settings_hidden_none">None yet. Long-press an icon in All Apps to hide it, e.g. an icon that shows up twice.</string>
+    <plurals name="settings_hidden_desc">
+        <item quantity="one">%1$d app hidden from All Apps. Long-press an icon in All Apps to hide another.</item>
+        <item quantity="other">%1$d apps hidden from All Apps. Long-press an icon in All Apps to hide another.</item>
+    </plurals>
+    <string name="settings_hidden_show">SHOW</string>
+    <string name="settings_hidden_pick">Tap an app to show it again</string>
+    <string name="settings_hidden_all">Show all</string>
+    <string name="settings_hidden_shown">%1$s is back in All Apps</string>
+    <string name="settings_hidden_all_done">All apps are shown again</string>
+
+    <string name="settings_system_title">SYSTEM SETTINGS</string>
+    <string name="settings_system_desc">Wi-Fi, Bluetooth, sound, display and developer options are in the headunit\'s Android settings.</string>
+    <string name="settings_system_open">OPEN</string>
+
+    <string name="settings_about_title">ABOUT</string>
+    <string name="settings_about_desc">KlikDash %1$s — a lightweight launcher for Android headunits. Open source (MIT). English Bible text: World English Bible (Public Domain); Indonesian Bible &amp; weather: bolls.life &amp; Open-Meteo.</string>
+
+    <string-array name="theme_names">
+        <item>AMBER</item>
+        <item>EMERALD</item>
+        <item>DAY</item>
+        <item>GLOSSY</item>
+    </string-array>
+    <string-array name="theme_desc">
+        <item>Warm black with an amber accent, the KlikDash default.</item>
+        <item>Greenish black with an emerald green accent.</item>
+        <item>Light cream background with dark text, easier to read in bright sunlight.</item>
+        <item>Clear glossy glass panels on black, with an ice-blue accent and full-color app icons.</item>
+    </string-array>
+
+    <string name="update_title_row">UPDATES</string>
+    <string name="update_desc">Installed version %1$s. %2$s Updates come from the official releases on GitHub and are only installed when the signature matches.</string>
+    <string name="update_crash_title">CRASH REPORTS</string>
+    <string name="update_crash_desc">When KlikDash closes because of an error, a report (error message, stack trace, version, headunit model) is sent to the developer the next time the headunit is online, so it can be fixed. No location or personal data; linked to a KlikBeam account only if the headunit is linked. Reports are kept for 30 days.</string>
+    <string name="update_auto_title">AUTOMATIC UPDATE CHECK</string>
+    <string name="update_auto_desc">Once each time the headunit turns on, after the internet connects (at most every 6 hours). When a new version is out, the offer appears while the car is stopped; nothing downloads until you tap. Choose Later to skip that version.</string>
+    <string name="update_never_checked">Never checked.</string>
+    <string name="update_last_checked">Last checked %1$s.</string>
+    <string name="update_just_now">just now</string>
+    <plurals name="update_minutes_ago">
+        <item quantity="one">%d minute ago</item>
+        <item quantity="other">%d minutes ago</item>
+    </plurals>
+    <plurals name="update_hours_ago">
+        <item quantity="one">%d hour ago</item>
+        <item quantity="other">%d hours ago</item>
+    </plurals>
+    <plurals name="update_days_ago">
+        <item quantity="one">%d day ago</item>
+        <item quantity="other">%d days ago</item>
+    </plurals>
+    <string name="update_check">CHECK UPDATE</string>
+    <string name="update_checking">CHECKING…</string>
+    <string name="update_no_internet">No internet connection</string>
+    <string name="update_check_title">Update check</string>
+    <string name="update_latest">KlikDash %1$s is up to date</string>
+    <string name="update_available">KlikDash %1$s available</string>
+    <string name="update_installed_size">Installed: %1$s · size %2$d KB</string>
+    <string name="update_later">Later</string>
+    <string name="update_download_install">Download &amp; install</string>
+    <string name="update_downloading">Downloading KlikDash %1$s</string>
+    <string name="update_installing">Installing… KlikDash will close briefly and then open again.</string>
+    <string name="update_allow_install">Allow KlikDash to install apps, then check for updates again</string>
+    <string name="update_title">Update</string>
+    <string name="update_try_later">Try again later</string>
+    <string name="update_err_storage">Storage is not writable</string>
+    <string name="update_err_http">Download failed (HTTP %1$d)</string>
+    <string name="update_err_corrupt">The APK file is corrupt</string>
+    <string name="update_err_not_klikdash">The APK is not KlikDash</string>
+    <string name="update_err_version">The APK version does not match the release</string>
+    <string name="update_err_signature">The APK signature does not match, update cancelled</string>
+
+    <string name="power_restore_all">RESTORE ALL</string>
+    <string name="power_restore">RESTORE</string>
+    <string name="power_desc">Stop apps from running silently in the background so the headunit stays lighter and cooler. The apps stay installed and open as usual. System apps, navigation and Zlink are not listed.</string>
+    <string name="power_checking">CHECKING APPS…</string>
+    <string name="power_need_adb_port_wifi">ADB NOT OPEN YET\n\nUSB debugging is on, but ADB port 5555 is closed. Open it without a computer over Wireless debugging.</string>
+    <string name="power_need_adb_port">ADB NOT OPEN YET\n\nUSB debugging is on, but ADB port 5555 is closed. Open it once from a Windows laptop: download klikapps.ashafizullah.com/adb, then double-click the file.</string>
+    <string name="power_open_adb">OPEN ADB</string>
+    <string name="power_need_adb">USB DEBUGGING NEEDED\n\nTurn it on in Settings › Developer options › USB debugging, then open the Power Saver tab again.</string>
+    <string name="power_no_apps">NO THIRD-PARTY APPS</string>
+    <plurals name="power_apps">
+        <item quantity="one">%d APP</item>
+        <item quantity="other">%d APPS</item>
+    </plurals>
+    <string name="power_count">%1$s  ·  %2$d RESTRICTED</string>
+    <string name="power_restricted">RESTRICTED</string>
+    <string name="power_restrict">RESTRICT</string>
+    <string name="power_st_restricted">CANNOT RUN IN BACKGROUND</string>
+    <string name="power_st_running">RUNNING IN BACKGROUND</string>
+    <string name="power_st_allowed">ALLOWED IN BACKGROUND</string>
+</resources>

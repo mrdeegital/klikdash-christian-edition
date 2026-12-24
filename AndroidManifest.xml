@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ashafizullah.klikdash">
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- Android 10+: fix GPS saat aplikasi lain di depan, untuk membetulkan jam (Clock); diberikan lewat ADB lokal. -->
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+    <!-- adbd lokal (127.0.0.1:5555, lihat Tweaks.java), unduhan Alkitab, cuaca Open-Meteo, asisten AI, dan server BEAM -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- Ubin TANYA: perintah suara untuk asisten AI -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Pembaruan dari Pengaturan bila ADB lokal tidak tersedia (Android meminta konfirmasi) -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- Pengingat jam doa melayang di atas Maps/Waze; diberikan lewat ADB lokal (DevotionAlarm.allowOverlay). -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <!-- Penjaga: mengenali Settings Android di depan untuk menutupnya dengan PIN (izin "akses penggunaan"). -->
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+    <!-- Penjaga anti-maling (CarGuard): hotspot HP pemilik yang tersambung (SSID), perangkat Bluetooth yang tersambung,
+         dan kabar jaringan tersedia (juga dipakai TripService untuk mengunggah begitu online). Semuanya izin normal. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+
+    <application
+        android:name=".App"
+        android:label="KlikDash"
+        android:icon="@drawable/ic_launcher"
+        android:theme="@style/KlikDash"
+        android:allowBackup="false"
+        android:networkSecurityConfig="@xml/network_security"
+        android:hardwareAccelerated="true">
+
+        <activity
+            android:name=".HomeActivity"
+            android:directBootAware="true"
+            android:launchMode="singleTask"
+            android:stateNotNeeded="true"
+            android:clearTaskOnLaunch="true"
+            android:excludeFromRecents="true"
+            android:resumeWhilePausing="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|locale|layoutDirection|fontScale">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".BibleActivity"
+            android:label="@string/app_bible"
+            android:icon="@drawable/ic_bible"
+            android:taskAffinity="com.ashafizullah.klikdash.bible"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|locale|layoutDirection|fontScale">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".DevotionActivity"
+            android:label="@string/app_devotion"
+            android:icon="@drawable/ic_devotion"
+            android:taskAffinity="com.ashafizullah.klikdash.devotion"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|locale|layoutDirection|fontScale">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".SettingsActivity"
+            android:label="@string/app_settings"
+            android:taskAffinity="com.ashafizullah.klikdash.settings"
+            android:launchMode="singleTask"
+            android:excludeFromRecents="true"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|locale|layoutDirection|fontScale" />
+
+        <activity
+            android:name=".AskActivity"
+            android:label="@string/app_ask"
+            android:icon="@drawable/ic_ask"
+            android:taskAffinity="com.ashafizullah.klikdash.ask"
+            android:launchMode="singleTask"
+            android:excludeFromRecents="true"
+            android:screenOrientation="unspecified">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- KlikBeam (BETA): mirror layar iPhone lewat WiFi. Dibuka dari Pengaturan › KLIKBEAM, tidak
+             tampil di daftar aplikasi selama aplikasi iOS-nya belum tersedia. -->
+        <activity
+            android:name=".BeamActivity"
+            android:label="@string/app_beam"
+            android:icon="@drawable/ic_beam"
+            android:taskAffinity="com.ashafizullah.klikdash.beam"
+            android:launchMode="singleTask"
+            android:excludeFromRecents="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|locale|layoutDirection|fontScale" />
+
+        <!-- Layar terbagi Android 9-11 (SplitScreen): jangkar sesaat yang dibuka dari shell ADB -->
+        <activity
+            android:name=".SplitAnchor"
+            android:exported="true"
+            android:taskAffinity="com.ashafizullah.klikdash.split"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:resizeableActivity="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <receiver
+            android:name=".DevotionAlarm"
+            android:exported="false" />
+
+        <receiver
+            android:name=".UpdatedReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- KlikBeam: menjaga proses tetap hidup selama penerima jalan (terutama saat jendela melayang) -->
+        <service
+            android:name=".BeamService"
+            android:exported="false" />
+
+        <!-- Buka ADB tanpa komputer lewat Wireless debugging (Android 11+); kode pairing diketik di notifikasinya -->
+        <service
+            android:name=".AdbWifiService"
+            android:exported="false" />
+
+        <!-- Akun KlikBeam: riwayat perjalanan dan lokasi parkir (TripService), hanya selama headunit terhubung ke akun -->
+        <service
+            android:name=".TripService"
+            android:directBootAware="true"
+            android:foregroundServiceType="location"
+            android:exported="false" />
+
+        <service
+            android:name=".BibleService"
+            android:exported="false" />
+
+        <service
+            android:name=".DevotionService"
+            android:exported="false" />
+
+        <!-- Hanya untuk melihat sesi media aplikasi lain (notch pemutar di home); notifikasinya tidak dibaca -->
+        <service
+            android:name=".MediaListener"
+            android:label="KlikDash"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

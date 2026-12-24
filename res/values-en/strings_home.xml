@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_tile_phone">PHONE</string>
+    <string name="home_tile_devotion">DEVOTIONS</string>
+    <string name="home_tile_bible">HOLY BIBLE</string>
+    <string name="home_tile_camera">360 CAMERA</string>
+    <string name="home_tile_system">SYSTEM</string>
+    <string name="home_tile_ask">ASK AI</string>
+
+    <string name="home_tile_all">ALL</string>
+    <string name="home_tile_apps">"APPS  →"</string>
+    <string name="home_tile_morning">MORNING</string>
+    <string name="home_tile_evening">EVENING</string>
+    <string name="home_tile_assistant">AI ASSISTANT</string>
+    <string name="home_tile_empty">EMPTY</string>
+    <string name="home_tile_tap_to_fill">TAP TO FILL</string>
+
+    <string name="home_ram">RAM %1$d%%</string>
+    <string name="home_cpu">CPU %1$d°C</string>
+    <string name="home_cpu_hot">CPU %1$d°C · HOT</string>
+    <string name="home_disk">STORAGE</string>
+    <string name="home_disk_short">DISK</string>
+    <string name="home_date">%1$d %2$s %3$d</string>
+    <string name="home_speed_unit">KM/H</string>
+    <string name="home_make_default">SET AS HOME SCREEN</string>
+    <string name="home_prayer_next_in">▸ %1$s IN %2$s</string>
+    <string name="home_weather_unset">WEATHER · ⚙</string>
+    <string name="home_location_approx">" · APPROX."</string>
+    <string name="home_cannot_open">Couldn\'t open the app</string>
+
+    <string name="home_all_apps">ALL APPS</string>
+    <string name="home_pick_for_slot">PICK FOR SLOT %1$02d</string>
+    <plurals name="home_app_count">
+        <item quantity="one">%1$d APP</item>
+        <item quantity="other">%1$d APPS</item>
+    </plurals>
+    <string name="home_app_filtered">%1$d OF %2$d</string>
+    <string name="home_search">SEARCH APPS</string>
+    <string name="home_search_short">SEARCH</string>
+    <string name="home_settings_button">"⚙  SETTINGS"</string>
+    <string name="home_close_button">"CLOSE  ✕"</string>
+    <string name="home_apps_loading">LOADING APPS…</string>
+    <string name="home_no_apps">NO APPS</string>
+    <string name="home_no_apps_for">NO APPS MATCH “%1$s”</string>
+    <string name="home_app_menu_tag">APP</string>
+    <string name="home_hide_desc">Hide from All Apps? Handy for icons that show up twice. The app is not removed, and you can bring it back in Settings → Hidden apps.</string>
+    <string name="home_hide">Hide</string>
+    <string name="home_app_info">App info</string>
+    <string name="home_hidden_done">%1$s hidden</string>
+
+    <string name="home_default_ok">KlikDash is now the home screen</string>
+    <string name="home_need_adb">Not done yet: can\'t reach the headunit\'s ADB. Turn on USB debugging in Developer options, then try again.</string>
+    <string name="home_need_adb_port">Not done yet: USB debugging is on, but this headunit doesn\'t open ADB to apps (port 5555, common on Android 11 and later). Open it once from a computer with adb tcpip 5555 (steps in the install guide), then try again.</string>
+    <string name="home_need_adb_port_laptop">Not done yet: USB debugging is on, but ADB port 5555 is closed. On Android 10 and older, open it once from a Windows laptop: download klikapps.ashafizullah.com/adb, double-click the file, connect the USB cable, then allow it on the headunit.</string>
+    <string name="home_adb_allow">When asked \"Allow USB debugging?\", tick \"Always allow\" and tap OK.</string>
+    <string name="home_adb_denied">Not allowed yet. Tap the button again, tick \"Always allow\" when asked \"Allow USB debugging?\", then tap OK.</string>
+    <string name="home_setprop_failed">Not done yet: this headunit refuses to change the home screen over ADB.</string>
+    <string name="home_restore_message">Go back to the stock launcher? KlikDash stays installed and can be made the home screen again from the button on its home screen.</string>
+    <string name="home_restore_confirm">Go back</string>
+    <string name="home_port_not_kept_title">ADB port doesn\'t stay open</string>
+    <string name="home_port_not_kept_message">This headunit closes ADB port 5555 every time it restarts. If KlikDash\'s home screen ever fails to open, the headunit can get stuck at the boot logo and can\'t be recovered remotely: KlikDash can\'t switch back to the stock launcher by itself, and you would need a USB cable to a laptop or recovery mode. Make it the home screen anyway?</string>
+    <string name="home_port_not_kept_confirm">Make it anyway</string>
+
+    <!-- Safe mode after the home screen crashes repeatedly (see Guard) -->
+    <string name="guard_title">KlikDash stopped several times while opening</string>
+    <string name="guard_message">To keep the headunit usable, the home screen opened in safe mode. Tap TRY AGAIN, or go back to the stock launcher. If it keeps happening, send a photo of this screen to the developer.</string>
+    <string name="guard_retry">TRY AGAIN</string>
+    <string name="guard_stock">STOCK LAUNCHER</string>
+
+    <string name="home_notch_book">BOOK %1$d</string>
+    <string name="home_notch_devotion">DEVOTIONS</string>
+    <string name="home_notch_paused">PAUSED</string>
+    <string name="home_notch_playing">BIBLE</string>
+
+    <string name="welcome_head">SAFE JOURNEY</string>
+    <string name="welcome_head_title">"%1$s  ·  %2$s"</string>
+    <plurals name="welcome_closing_in">
+        <item quantity="one">"CLOSING IN %1$d SECOND  ·  TAP TO CLOSE"</item>
+        <item quantity="other">"CLOSING IN %1$d SECONDS  ·  TAP TO CLOSE"</item>
+    </plurals>
+    <string name="welcome_default_title">Traveler\'s Prayer</string>
+    <string name="welcome_default_verse">Yahweh will keep your going out and your coming in, from this time forward, and forever more.</string>
+    <string name="welcome_default_ref">Psalm 121:8</string>
+    <string name="welcome_default_text">Lord Jesus, guide our journey today with Your peace, alertness, and protection until we reach our destination safely. Amen.</string>
+
+    <string name="notice_ok">SUCCESS</string>
+    <string name="notice_fail">FAILED</string>
+    <string name="notice_remind">REMINDER</string>
+    <string name="notice_info">INFO</string>
+    <string name="quick_title">QUICK PANEL</string>
+    <string name="quick_volume">VOLUME</string>
+    <string name="quick_mute">MUTE</string>
+    <string name="quick_brightness">BRIGHTNESS</string>
+    <string name="quick_screen">SCREEN</string>
+    <string name="quick_saver">SCREENSAVER NOW</string>
+    <string name="quick_brightness_allow">Allow KlikDash to modify system settings, then come back to change the brightness.</string>
+    <string name="quick_settings">SETTINGS</string>
+    <string name="quick_split">SPLIT SCREEN</string>
+    <string name="quick_split_pick">PICK 2 APPS</string>
+    <string name="home_split_left">SPLIT SCREEN · LEFT APP</string>
+    <string name="home_split_right">SPLIT SCREEN · RIGHT APP</string>
+    <string name="split_same">Pick a different app for the right side.</string>
+    <string name="split_swap">⇄  SWAP</string>
+    <string name="split_unsupported">This headunit does not allow two apps on one screen.</string>
+    <string name="split_need_reboot">Side-by-side windows work after the headunit restarts. Restart it once, then try again.</string>
+    <string name="split_hint">Tap the handle in the middle to close one app or swap sides. Drag it to resize, or to the edge to close.</string>
+    <string name="split_close_all">✕  CLOSE ALL</string>
+    <string name="split_warn_title">Two apps at once can slow things down</string>
+    <string name="split_warn_text">Running two apps together needs more memory and processing power. On some headunits, especially those with little RAM, the screen may stutter or one of the apps may close by itself. How well it works depends on each headunit\'s specs. Continue?</string>
+    <string name="split_warn_go">CONTINUE</string>
+    <string name="split_warn_never">DON\'T REMIND ME AGAIN</string>
+</resources>

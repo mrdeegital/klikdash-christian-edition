@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_devotion">Devotions</string>
+    <string name="channel_devotion">Devotion Audio</string>
+    <string name="channel_prayer">Prayer Hour Reminders</string>
+    <string name="devotion_morning">MORNING</string>
+    <string name="devotion_evening">EVENING</string>
+    <string name="devotion_listen">LISTEN</string>
+    <string name="devotion_play">PLAY</string>
+    <string name="devotion_pause">PAUSE</string>
+    <string name="devotion_stop">STOP</string>
+    <string name="devotion_prev_btn">PREVIOUS</string>
+    <string name="devotion_next_btn">NEXT</string>
+    <string name="devotion_reset_btn">RESET</string>
+    <string name="devotion_amen_btn">AMEN · DONE</string>
+    <string name="devotion_tap_count">AMEN · %1$d/%2$d</string>
+    <string name="devotion_done_next">NEXT →</string>
+    <string name="devotion_done_short">DONE</string>
+    <string name="devotion_no_tts_title">Text-to-Speech Not Installed</string>
+    <string name="devotion_no_tts_msg">Install Google Speech Services from the Play Store so Devotions and Bible verses can be read aloud.</string>
+    <string name="prayer_notify_title">PRAYER HOUR · %1$s · %2$s</string>
+    <string name="prayer_notify_body">%1$s — %2$s</string>
+</resources>

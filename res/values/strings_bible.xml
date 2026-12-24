@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_bible">Alkitab</string>
+    <string name="channel_bible">Audio Alkitab</string>
+    <string name="bible_all">SEMUA</string>
+    <string name="bible_ot">PL</string>
+    <string name="bible_nt">PB</string>
+    <string name="bible_loading">Memuat pasal…</string>
+    <string name="bible_need_net">Pasal ini belum tersimpan luring. Hubungkan internet atau tekan UNDUH TB PENUH.</string>
+    <string name="bible_verses_unit">ayat</string>
+    <string name="bible_download_tb">UNDUH TB</string>
+    <string name="bible_downloading">UNDUH %1$d%%</string>
+    <string name="bible_offline_ok">TB LURING ✓</string>
+    <string name="bible_offline_ready">Alkitab TB sudah tersimpan penuh luring.</string>
+    <string name="bible_download_done">Alkitab TB lengkap berhasil diunduh untuk pemakaian luring.</string>
+    <string name="bible_download_fail">Gagal mengunduh Alkitab TB: %1$s</string>
+    <string name="bible_rep_next">LANJUT</string>
+    <string name="bible_rep_verse">ULANG AYAT</string>
+    <string name="bible_rep_chapter">ULANG PASAL</string>
+</resources>

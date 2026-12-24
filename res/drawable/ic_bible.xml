@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Alkitab terbuka dengan penanda salib amber. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path android:fillColor="#FFECE6D8"
+        android:pathData="M7,11c5,0 11,1.4 15,4v22c-4,-2.4 -10,-3.6 -15,-3.6zM41,11c-5,0 -11,1.4 -15,4v22c4,-2.4 10,-3.6 15,-3.6z" />
+    <path android:fillColor="#FFFFB000"
+        android:pathData="M22.5,14h3v6h4v3h-4v14h-3v-14h-4v-3h4z" />
+</vector>

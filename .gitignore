@@ -1,0 +1,18 @@
+# Hasil build & paket release GitHub
+build/
+release/
+
+# Kunci tanda tangan APK: simpan cadangan di tempat aman, jangan di repo
+*.keystore
+*.jks
+klikdash-keystore.pass
+
+# macOS
+.DS_Store
+
+# Bahan desain tidak masuk repo.
+design/
+
+# Folder kerja lokal di luar repo
+/social-media/
+/video-tutorial/

@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pengaturan (tab Launcher & Hemat Daya), tema, dan pembaruan. -->
+<resources>
+    <string name="settings_title">PENGATURAN</string>
+    <string name="settings_close">TUTUP  ✕</string>
+    <string-array name="settings_tab_names">
+        <item>LAUNCHER</item>
+        <item>HEMAT DAYA</item>
+        <item>PEMBERSIH &amp; ADB</item>
+        <item>ASISTEN AI</item>
+        <item>KLIKBEAM</item>
+        <item>AKUN</item>
+        <item>PEMBARUAN</item>
+    </string-array>
+    <string-array name="settings_tab_captions">
+        <item>TAMPILAN &amp; PINTASAN</item>
+        <item>APLIKASI DI LATAR</item>
+        <item>DEBLOAT &amp; DIAGNOSTIK</item>
+        <item>PROFIL &amp; SUARA</item>
+        <item>MIRROR HP · BETA</item>
+        <item>PARKIR &amp; PERJALANAN</item>
+        <item formatted="false">VERSI %1$s</item>
+    </string-array>
+
+    <!-- Kelompok tab Launcher: judul dan ringkasan setelan -->
+    <string name="settings_group_look">TAMPILAN</string>
+    <string name="settings_group_prayer">JAM DOA &amp; LITURGI</string>
+    <string name="settings_group_home">HOME</string>
+    <string name="settings_group_system">SISTEM</string>
+    <string name="settings_group_theme_auto">TEMA OTOMATIS</string>
+    <string name="settings_group_tiles">%1$d PINTASAN</string>
+    <string name="settings_group_alert">PENGINGAT %1$s</string>
+    <string name="settings_group_saver">%1$s · %2$s</string>
+    <string name="settings_group_welcome">SAMBUTAN %1$s</string>
+    <string name="settings_group_start">BUKA %1$s</string>
+    <string name="settings_group_pin">PIN AKTIF</string>
+    <string name="settings_group_hidden">%1$d DISEMBUNYIKAN</string>
+
+    <string name="settings_on">NYALA</string>
+    <string name="settings_off">MATI</string>
+
+    <string name="settings_home_title">TAMPILAN UTAMA</string>
+    <string name="settings_home_on">KlikDash sedang menjadi tampilan utama headunit. Kembali ke launcher bawaan kapan saja; KlikDash tetap terpasang.</string>
+    <string name="settings_home_off">Launcher bawaan masih menjadi tampilan utama. Jadikan KlikDash tampilan utama agar muncul setiap headunit menyala.</string>
+    <string name="settings_home_restore">LAUNCHER BAWAAN</string>
+    <string name="settings_home_make">JADIKAN UTAMA</string>
+
+    <string name="settings_clock_title">FORMAT JAM</string>
+    <string name="settings_clock_desc">Jam di home, jadwal jam doa, dan pengingat harian. Format 12 jam menampilkan AM/PM di samping jam.</string>
+    <string name="settings_clock_24">24 JAM</string>
+    <string name="settings_clock_12">12 JAM</string>
+    <string name="settings_orient_title">ORIENTASI LAYAR</string>
+    <string name="settings_orient_desc">Otomatis mengikuti rotasi headunit. Pilih MENDATAR bila layar jadi tegak setelah KlikDash dijadikan tampilan utama: panel headunit itu aslinya tegak dan launcher bawaannya yang memaksa mendatar. Berlaku untuk semua layar KlikDash.</string>
+    <string name="settings_orient_auto">OTOMATIS</string>
+    <string name="settings_orient_landscape">MENDATAR</string>
+    <string name="settings_orient_portrait">TEGAK</string>
+    <string name="settings_method_title">JADWAL JAM DOA</string>
+    <string name="settings_method_desc">Aktif: %1$s. Surya menyelaraskan doa Pagi, Tengah Hari, dan Petang ke posisi matahari di lokasi headunit (%2$s–%3$s).</string>
+    <string name="settings_method_fixed">TETAP (06·09·12·18·21)</string>
+    <string name="settings_method_solar">SURYA (TERBIT–TERBENAM)</string>
+    <string name="settings_method_fixed_name">Jam Kanonik Tetap (06:00, 09:00, 12:00, 18:00, 21:00)</string>
+    <string name="settings_method_solar_name">Surya Otomatis (Terbit, 09:00, Kulminasi, Terbenam, 21:00)</string>
+    <string name="settings_liturgy_title">KALENDER GEREJAWI HARI INI</string>
+    <string name="settings_liturgy_desc">%1$s · Ayat harian: %2$s.</string>
+
+    <string name="settings_lang_title">BAHASA</string>
+    <string name="settings_lang_desc">Bahasa tampilan KlikDash. Asisten AI punya pengaturan bahasa sendiri di tab Asisten AI.</string>
+
+    <string name="settings_theme_title">TEMA</string>
+    <string name="settings_theme_auto_title">TEMA OTOMATIS</string>
+    <string name="settings_theme_auto_desc">Berganti sendiri antara tema siang dan tema malam mengikuti matahari di lokasi headunit. Hari ini siang dari %1$s sampai %2$s.</string>
+    <string name="settings_theme_day_title">TEMA SIANG</string>
+    <string name="settings_theme_day_desc">Dipakai dari matahari terbit (%1$s) sampai terbenam (%2$s).</string>
+    <string name="settings_theme_night_title">TEMA MALAM</string>
+    <string name="settings_theme_night_desc">Dipakai dari matahari terbenam (%1$s) sampai terbit lagi (%2$s).</string>
+
+    <string name="settings_tiles_title">JUMLAH PINTASAN</string>
+    <string name="settings_tiles_desc">Pintasan di home, termasuk SEMUA. Makin sedikit, makin besar jam dan jadwal jam doa di kiri, juga pintasan, ikon, dan tulisannya. Pintasan yang tidak tampil tetap tersimpan dan muncul lagi bila jumlahnya ditambah.</string>
+
+    <string name="settings_wp_title">LATAR BERANDA</string>
+    <string name="settings_wp_default">BAWAAN</string>
+    <string name="settings_wp_desc_default">Menggunakan latar polos tema KlikDash yang paling ringan.</string>
+    <string name="settings_wp_desc_photo">Foto pilihan sendiri sebagai wallpaper layar utama (diredupkan agar jam tetap kontras).</string>
+    <string name="settings_wp_saved">Wallpaper beranda disimpan</string>
+
+    <string name="settings_saver_title">SCREENSAVER</string>
+    <string name="settings_saver_desc">Jam dan tanggal, muncul bila home tidak disentuh 30 detik atau sekian menit. Hanya di home: tidak menutupi aplikasi lain seperti Maps atau CarPlay. Ketuk layar untuk kembali.</string>
+    <string name="settings_saver_sec">%1$d DTK</string>
+    <string name="settings_saver_sec_long">%1$d DETIK</string>
+    <string name="settings_saver_min_long">%1$d MENIT</string>
+    <string name="settings_saver_bg_title">LATAR SCREENSAVER</string>
+    <string name="settings_saver_bg_black_desc">Hitam polos, paling nyaman di malam hari.</string>
+    <string name="settings_saver_bg_photo_desc">Foto pilihan sendiri, diredupkan sedikit supaya jam tetap terbaca.</string>
+    <string name="settings_saver_black">HITAM</string>
+    <string name="settings_saver_photo">FOTO</string>
+    <string name="settings_saver_change">GANTI FOTO</string>
+    <string name="settings_saver_preview">COBA</string>
+    <string name="settings_saver_no_picker">Headunit ini tidak punya aplikasi untuk memilih foto</string>
+    <string name="settings_saver_saved">Foto screensaver disimpan</string>
+    <string name="settings_saver_failed">Foto tidak bisa dibuka. Coba foto lain.</string>
+
+    <string name="settings_welcome_title">SAMBUTAN</string>
+    <string name="settings_welcome_desc">Tampil di home saat headunit menyala. %1$s</string>
+    <string name="settings_welcome_now_off">Sekarang dimatikan.</string>
+    <string name="settings_welcome_now_custom">Sekarang memakai teks Anda sendiri.</string>
+    <string name="settings_welcome_now_default">Sekarang memakai doa perjalanan &amp; ayat Alkitab (bawaan).</string>
+    <string name="settings_welcome_default">BAWAAN</string>
+    <string name="settings_welcome_custom">CUSTOM</string>
+    <string name="settings_welcome_view">LIHAT</string>
+    <string name="settings_welcome_disabled">Sambutan sedang dimatikan</string>
+    <string name="settings_welcome_dialog">Sambutan sendiri</string>
+    <string name="settings_welcome_f_title">JUDUL</string>
+    <string name="settings_welcome_f_title_hint">mis. Doa perjalanan</string>
+    <string name="settings_welcome_f_verse">AYAT ALKITAB / KUTIPAN (OPSIONAL)</string>
+    <string name="settings_welcome_f_verse_hint">mis. TUHAN adalah gembalaku, takkan kekurangan aku.</string>
+    <string name="settings_welcome_f_ref">REFERENSI AYAT (OPSIONAL)</string>
+    <string name="settings_welcome_f_ref_hint">mis. Mazmur 23:1</string>
+    <string name="settings_welcome_f_text">DOA ATAU PESAN</string>
+    <string name="settings_welcome_f_text_hint">mis. Tuhan Yesus, berkati perjalanan kami hari ini.</string>
+    <string name="settings_welcome_need_text">Isi ayat atau pesan doa</string>
+
+    <string name="settings_start_title">BUKA SAAT MENYALA</string>
+    <string name="settings_start_desc_none">Pilih satu aplikasi yang langsung dibuka saat headunit menyala, mis. Maps atau pemutar musik. Sekarang tidak ada.</string>
+    <string name="settings_start_desc">%1$s dibuka sendiri saat headunit menyala. Bila sambutan tampil, dibuka setelah sambutan ditutup. Tidak dibuka saat mobil berjalan.</string>
+    <string name="settings_start_missing">Aplikasi yang dipilih sudah tidak ada di headunit. Pilih yang lain atau matikan.</string>
+    <string name="settings_start_pick">PILIH</string>
+    <string name="settings_start_change">GANTI</string>
+    <string name="settings_start_dialog">Aplikasi yang dibuka saat menyala</string>
+    <string name="settings_start_set">%1$s akan dibuka saat headunit menyala</string>
+
+    <string name="settings_prayer_title">PENGINGAT JAM DOA</string>
+    <string name="settings_prayer_desc">Notifikasi saat memasuki jam doa harian beserta ayat renungan. Muncul juga di atas aplikasi lain seperti Maps.</string>
+    <string name="settings_prayer_test">COBA</string>
+    <string name="settings_prayer_hours_title">PILIH JAM PENGINGAT</string>
+    <string name="settings_prayer_hours_desc">Pilih jam doa mana saja yang akan memunculkan pengingat harian.</string>
+
+    <string name="settings_tiles_reset_title">PINTASAN HOME</string>
+    <string name="settings_tiles_reset_desc">Tekan lama pintasan di home untuk mengganti atau memindahkan aplikasinya. Atur ulang mengembalikan susunan bawaan KlikDash.</string>
+    <string name="settings_tiles_reset">ATUR ULANG</string>
+    <string name="settings_tiles_reset_confirm">Kembalikan semua pintasan home ke susunan bawaan?</string>
+    <string name="settings_tiles_reset_button">Atur ulang</string>
+    <string name="settings_tiles_reset_done">Pintasan dikembalikan ke bawaan</string>
+
+    <string name="settings_hidden_title">APLIKASI TERSEMBUNYI</string>
+    <string name="settings_hidden_none">Belum ada. Tekan lama ikon di Semua Aplikasi untuk menyembunyikannya, mis. ikon yang muncul dobel.</string>
+    <plurals name="settings_hidden_desc">
+        <item quantity="other">%1$d aplikasi disembunyikan dari Semua Aplikasi. Tekan lama ikon di Semua Aplikasi untuk menyembunyikan yang lain.</item>
+    </plurals>
+    <string name="settings_hidden_show">TAMPILKAN</string>
+    <string name="settings_hidden_pick">Ketuk aplikasi untuk menampilkannya lagi</string>
+    <string name="settings_hidden_all">Tampilkan semua</string>
+    <string name="settings_hidden_shown">%1$s tampil lagi di Semua Aplikasi</string>
+    <string name="settings_hidden_all_done">Semua aplikasi tampil lagi</string>
+
+    <string name="settings_system_title">PENGATURAN SISTEM</string>
+    <string name="settings_system_desc">Wi-Fi, Bluetooth, suara, layar, dan opsi pengembang ada di pengaturan Android headunit.</string>
+    <string name="settings_system_open">BUKA</string>
+
+    <string name="settings_about_title">TENTANG</string>
+    <string name="settings_about_desc">KlikDash %1$s — launcher ringan untuk headunit Android. Sumber terbuka (MIT). Teks Alkitab Inggris: World English Bible (Public Domain); Alkitab Indonesia &amp; cuaca: bolls.life &amp; Open-Meteo.</string>
+
+    <string-array name="theme_names">
+        <item>AMBER</item>
+        <item>ZAMRUD</item>
+        <item>SIANG</item>
+        <item>KILAP</item>
+    </string-array>
+    <string-array name="theme_desc">
+        <item>Hitam hangat dengan aksen amber, bawaan KlikDash.</item>
+        <item>Hitam kehijauan dengan aksen hijau zamrud.</item>
+        <item>Latar krem terang dengan teks gelap, lebih terbaca di bawah terik matahari.</item>
+        <item>Panel kaca bening yang mengilap di atas latar hitam, aksen biru es, dan ikon aplikasi berwarna asli.</item>
+    </string-array>
+
+    <string name="update_title_row">PEMBARUAN</string>
+    <string name="update_desc">Versi terpasang %1$s. %2$s Pembaruan diambil dari rilis resmi di GitHub dan hanya dipasang bila tanda tangannya cocok.</string>
+    <string name="update_crash_title">LAPORAN CRASH</string>
+    <string name="update_crash_desc">Bila KlikDash tertutup karena error, laporannya (pesan error, jejak kode, versi, model headunit) dikirim ke pengembang saat online berikutnya, supaya bisa diperbaiki. Tanpa lokasi atau data pribadi; dikaitkan ke akun KlikBeam hanya bila headunit terhubung. Laporan disimpan 30 hari.</string>
+    <string name="update_auto_title">CEK UPDATE OTOMATIS</string>
+    <string name="update_auto_desc">Sekali tiap headunit menyala, setelah internet tersambung (paling sering 6 jam sekali). Bila ada versi baru, tawarannya muncul saat mobil berhenti; unduhan tetap menunggu ketukan Anda. Pilih Nanti agar versi itu tidak ditawarkan lagi.</string>
+    <string name="update_never_checked">Belum pernah dicek.</string>
+    <string name="update_last_checked">Terakhir dicek %1$s.</string>
+    <string name="update_just_now">baru saja</string>
+    <plurals name="update_minutes_ago">
+        <item quantity="other">%d menit lalu</item>
+    </plurals>
+    <plurals name="update_hours_ago">
+        <item quantity="other">%d jam lalu</item>
+    </plurals>
+    <plurals name="update_days_ago">
+        <item quantity="other">%d hari lalu</item>
+    </plurals>
+    <string name="update_check">CEK UPDATE</string>
+    <string name="update_checking">MENGECEK…</string>
+    <string name="update_no_internet">Tidak ada koneksi internet</string>
+    <string name="update_check_title">Cek update</string>
+    <string name="update_latest">KlikDash %1$s sudah versi terbaru</string>
+    <string name="update_available">KlikDash %1$s tersedia</string>
+    <string name="update_installed_size">Terpasang: %1$s · ukuran %2$d KB</string>
+    <string name="update_later">Nanti</string>
+    <string name="update_download_install">Unduh &amp; pasang</string>
+    <string name="update_downloading">Mengunduh KlikDash %1$s</string>
+    <string name="update_installing">Memasang… KlikDash akan tertutup sebentar lalu terbuka lagi.</string>
+    <string name="update_allow_install">Izinkan KlikDash memasang aplikasi, lalu cek update lagi</string>
+    <string name="update_title">Pembaruan</string>
+    <string name="update_try_later">Coba lagi nanti</string>
+    <string name="update_err_storage">Penyimpanan tidak bisa ditulis</string>
+    <string name="update_err_http">Unduhan gagal (HTTP %1$d)</string>
+    <string name="update_err_corrupt">File APK rusak</string>
+    <string name="update_err_not_klikdash">APK bukan KlikDash</string>
+    <string name="update_err_version">Versi APK tidak sesuai rilis</string>
+    <string name="update_err_signature">Tanda tangan APK tidak cocok, pembaruan dibatalkan</string>
+
+    <string name="power_restore_all">KEMBALIKAN SEMUA</string>
+    <string name="power_restore">KEMBALIKAN</string>
+    <string name="power_desc">Larang aplikasi berjalan diam-diam di latar supaya headunit lebih ringan dan dingin. Aplikasinya tetap terpasang dan bisa dibuka seperti biasa. Aplikasi sistem, navigasi, dan Zlink tidak ditampilkan.</string>
+    <string name="power_checking">MEMERIKSA APLIKASI…</string>
+    <string name="power_need_adb_port_wifi">ADB BELUM TERBUKA\n\nUSB debugging sudah aktif, tapi port ADB 5555 tertutup. Buka tanpa komputer lewat Wireless debugging.</string>
+    <string name="power_need_adb_port">ADB BELUM TERBUKA\n\nUSB debugging sudah aktif, tapi port ADB 5555 tertutup. Buka sekali dari laptop Windows: unduh klikapps.ashafizullah.com/adb, lalu klik dua kali file-nya.</string>
+    <string name="power_open_adb">BUKA ADB</string>
+    <string name="power_need_adb">BUTUH USB DEBUGGING\n\nAktifkan di Pengaturan › Opsi pengembang › USB debugging, lalu buka tab Hemat Daya lagi.</string>
+    <string name="power_no_apps">TIDAK ADA APLIKASI PIHAK KETIGA</string>
+    <plurals name="power_apps">
+        <item quantity="other">%d APLIKASI</item>
+    </plurals>
+    <string name="power_count">%1$s  ·  %2$d DIBATASI</string>
+    <string name="power_restricted">DIBATASI</string>
+    <string name="power_restrict">BATASI</string>
+    <string name="power_st_restricted">TIDAK BISA JALAN DI LATAR</string>
+    <string name="power_st_running">SEDANG BERJALAN DI LATAR</string>
+    <string name="power_st_allowed">BOLEH JALAN DI LATAR</string>
+</resources>

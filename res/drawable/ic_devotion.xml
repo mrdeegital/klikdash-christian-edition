@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Salib Kristiani dengan lengkung cahaya amber: Saat Teduh & Jam Doa. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path android:fillColor="#FFFFB000"
+        android:pathData="M24,6a18,18 0 0 1 16,9.8l-2.6,1.4a15,15 0 0 0 -26.8,0l-2.6,-1.4a18,18 0 0 1 16,-9.8z" />
+    <path android:fillColor="#FFECE6D8"
+        android:pathData="M21.5,12h5v10h9.5v5h-9.5v15h-5v-15h-9.5v-5h9.5z" />
+</vector>

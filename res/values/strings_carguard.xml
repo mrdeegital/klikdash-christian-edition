@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Penjaga anti-maling (CarGuard): layar penuh, PIN, dan baris di tab Akun Pengaturan. -->
+<resources>
+    <string name="carguard_attention">PERHATIAN</string>
+    <string name="carguard_sample_message">Mobil ini dilaporkan hilang. Jika Anda menemukannya atau bukan pemiliknya, hubungi:</string>
+    <string name="carguard_test_note">UJI PENJAGA: beginilah tampilan headunit bila mobil menyala tanpa HP yang dikenali.</string>
+    <string name="carguard_enter_pin">MASUKKAN PIN</string>
+    <string name="carguard_wrong_pin">PIN SALAH</string>
+    <string name="carguard_wait">COBA LAGI DALAM %1$d DETIK</string>
+    <string name="carguard_close_test">TUTUP UJI</string>
+    <string name="carguard_title">PENJAGA ANTI-MALING</string>
+    <string name="carguard_status_off">Mati. Atur dari aplikasi KlikBeam (Pro): Garasi › mobil › Penjaga anti-maling. Bila mobil menyala tanpa HP pemilik, headunit menampilkan pesan pemilik sampai PIN dimasukkan, tanpa perlu internet.</string>
+    <string name="carguard_status_on">Aktif, diatur dari aplikasi KlikBeam. %1$s. Pesan tampil %2$d menit setelah mobil menyala bila tidak ada HP dikenali yang tersambung.</string>
+    <string name="carguard_hotspot">hotspot</string>
+    <string name="carguard_bluetooth">Bluetooth</string>
+    <string name="carguard_test">UJI</string>
+    <plurals name="carguard_trusted_count">
+        <item quantity="one">1 HP dikenali</item>
+        <item quantity="other">%d HP dikenali</item>
+    </plurals>
+    <string name="carguard_warn_overlay">⚠ Izin tampil di atas aplikasi lain belum diberikan: pesan penjaga tidak bisa muncul. Ketuk IZINKAN.</string>
+    <string name="carguard_warn_ssid">⚠ Lokasi/izin dibutuhkan untuk mengenali hotspot: izinkan lokasi (juga di latar) untuk KlikDash dan nyalakan lokasi, atau matikan hotspot di headunit.</string>
+    <string name="carguard_allow">IZINKAN</string>
+    <string name="carguard_settings_locked">PENGATURAN TERKUNCI</string>
+    <string name="carguard_settings_locked_desc">Penjaga anti-maling aktif. Masukkan PIN penjaga untuk membuka pengaturan.</string>
+    <string name="carguard_settings_locked_hint">Terbuka sendiri bila HP yang dikenali tersambung. Lupa PIN? Matikan penjaga dari aplikasi KlikBeam saat headunit online.</string>
+    <string name="carguard_cancel">BATAL</string>
+    <string name="carguard_warn_usage">⚠ Izin akses penggunaan belum diberikan: Settings Android tidak bisa dikunci. Ketuk IZINKAN, lalu nyalakan untuk KlikDash.</string>
+    <string name="carguard_status_lock">Pengaturan dikunci PIN: Pengaturan KlikDash dan Settings Android meminta PIN setiap kali dibuka.</string>
+    <string name="carguard_status_lock_only">Pesan penjaga mati. Pengaturan dikunci PIN: Pengaturan KlikDash dan Settings Android meminta PIN setiap kali dibuka (diatur dari aplikasi KlikBeam).</string>
+</resources>
