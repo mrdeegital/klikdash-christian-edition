@@ -39,6 +39,20 @@
 > This repository is a custom **Christian & CleanYourHeadunit Edition** fork built on top of **[KlikDash](https://github.com/ashafizullah/klikdash)** (`v1.10.6`, MIT License), originally created by **[Adam Suchi Hafizullah](https://github.com/ashafizullah)**. Huge credit and appreciation to Adam for the lightweight pure-Java headunit launcher architecture, NWD hardware/trip integration, and open-source foundation.  
 > Upstream ADB diagnostics & debloater workflows (`CleanerPanel`) are adapted from **[CleanYourHeadunit](https://github.com/vickyvirgian/CleanYourHeadunit)** by **[vickyvirgian](https://github.com/vickyvirgian)**.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/img/home-chip.png" width="49%" alt="KlikDash home screen">
+  <img src="docs/img/home-settings.png" width="49%" alt="KlikDash home and settings">
+</p>
+<p align="center">
+  <img src="docs/img/settings.png" width="49%" alt="KlikDash settings">
+  <img src="docs/img/tanya.png" width="49%" alt="KlikDash AI assistant">
+</p>
+<p align="center">
+  <img src="docs/img/power.png" width="49%" alt="KlikDash power menu">
+</p>
+
 ## About
 
 KlikDash replaces the headunit's stock launcher with a static instrument-panel home screen (~0–1% CPU,

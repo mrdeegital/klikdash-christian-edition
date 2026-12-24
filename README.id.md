@@ -39,6 +39,20 @@
 > Repositori ini merupakan edisi turunan (**Christian & CleanYourHeadunit Edition**) yang dibangun di atas **[KlikDash](https://github.com/ashafizullah/klikdash)** (`v1.10.6`, Lisensi MIT), karya asli **[Adam Suchi Hafizullah](https://github.com/ashafizullah)**. Apresiasi dan terima kasih sebesar-besarnya kepada Adam atas arsitektur launcher Java murni yang ringan, integrasi panel instrumen NWD, dan fondasi open-source-nya.  
 > Fitur pembersih & diagnostik ADB (`CleanerPanel`) diadaptasi dari **[CleanYourHeadunit](https://github.com/vickyvirgian/CleanYourHeadunit)** oleh **[vickyvirgian](https://github.com/vickyvirgian)**.
 
+## Tangkapan Layar
+
+<p align="center">
+  <img src="docs/img/home-chip.png" width="49%" alt="KlikDash home screen">
+  <img src="docs/img/home-settings.png" width="49%" alt="KlikDash home and settings">
+</p>
+<p align="center">
+  <img src="docs/img/settings.png" width="49%" alt="KlikDash settings">
+  <img src="docs/img/tanya.png" width="49%" alt="KlikDash AI assistant">
+</p>
+<p align="center">
+  <img src="docs/img/power.png" width="49%" alt="KlikDash power menu">
+</p>
+
 ## Tentang
 
 KlikDash menggantikan launcher bawaan headunit dengan home statis bergaya panel instrumen (~0–1% CPU, ~30 MB RAM).
